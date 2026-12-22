@@ -1,6 +1,9 @@
 <div align="center">
 
 <img src="site/assets/images/ijasydali_vertical_burgundy.png" alt="Ijasydali Thread & Needle" width="100%">
+<br>
+
+**[Laman Web](https://ijasydali-thread-needle-site.vercel.app)**
 
 <br>
 <br>
