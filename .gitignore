@@ -1,0 +1,41 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+.antigravity/
+
+# Local development
+node_modules/
+__pycache__/
+*.log
+*.tmp
+*.bak
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Original design references
+/references/
+
+# Original source assets
+/assets/
+
+# Development specifications
+/BUILD-BRIEF.md
+
+# Archives
+*.zip
+
+# Local testing and screenshots
+/screenshots/
+/test-results/
+/playwright-report/
