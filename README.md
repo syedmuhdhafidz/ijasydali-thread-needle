@@ -265,7 +265,7 @@ Mari bincangkan potongan, ukuran dan perincian yang sesuai untuk anda.
 
 ### [Hubungi Pn. Alijah melalui WhatsApp](https://wa.me/60199062138?text=Assalamualaikum%20Pn.%20Alijah%2C%20saya%20berminat%20untuk%20menempah%20baju%20kurung%20daripada%20Ijasydali%20Thread%20%26%20Needle.%20Boleh%20saya%20tahu%20lebih%20lanjut%20mengenai%20tempahan%3F)
 
-**[(+60)019-906 2138](https://wa.me/60199062138)**
+**[(+60)19-906 2138](https://wa.me/60199062138)**
 
 <br>
 
