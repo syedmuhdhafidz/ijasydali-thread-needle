@@ -13,7 +13,7 @@
     whatsappNumber: '60199062138',
     whatsappDisplay: '(+60)19-906 2138',
     generalMessage:
-      'Assalamualaikum Pn. Alijah, saya berminat untuk menempah baju kurung daripada Ijasydali Thread & Needle. Boleh saya tahu lebih lanjut mengenai tempahan?'
+      'Assalamualaikum Pn. Alijah, saya berminat untuk menempah baju daripada Ijasydali Thread & Needle. Boleh saya tahu lebih lanjut mengenai tempahan?'
   };
 
   /* ========================================================================

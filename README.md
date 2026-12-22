@@ -1,118 +1,277 @@
+<div align="center">
+
+<img src="site/assets/images/ijasydali_vertical_burgundy.png" alt="Ijasydali Thread & Needle" width="100%">
+
+<br>
+<br>
+
 # Ijasydali Thread & Needle
 
-Single-page responsive tailoring portfolio and WhatsApp enquiry website for **Ijasydali Thread & Needle**, a home-based bespoke Baju Kurung tailoring service operated by **Pn. Alijah**.
+### *Dijahit Khas Untuk Anda*
 
-All customer-facing copy is in Malaysian Bahasa Melayu, styled in the approved **Modern Malay Heritage** editorial direction (Warm Ivory, Warm Linen, Deep Burgundy, Traditional Maroon, Antique Gold, Espresso, and Muted Brown).
+Setiap helaian baju dijahit sendiri oleh Pn. Alijah,<br>
+mengikut ukuran, keselesaan dan cita rasa anda.
 
-## Technology Stack
+<br>
 
-- Semantic HTML5 (`lang="ms"`)
-- Modern CSS3 with custom properties, CSS Grid, Flexbox, and native scroll snap (no Tailwind runtime CDN or build step)
-- Vanilla JavaScript (zero runtime dependencies, no frameworks, no tracking or analytics)
-- Local PNG/JPG image assets and inline SVG icons
-- Native `<dialog>` lightbox modal and native `<details>`/`<summary>` FAQ accordions
-- Google Fonts: `Cormorant Garamond` and `DM Sans` with system fallbacks
+**[Hubungi Pn. Alijah melalui WhatsApp](https://wa.me/60199062138?text=Assalamualaikum%20Pn.%20Alijah%2C%20saya%20berminat%20untuk%20menempah%20baju%20kurung%20daripada%20Ijasydali%20Thread%20%26%20Needle.%20Boleh%20saya%20tahu%20lebih%20lanjut%20mengenai%20tempahan%3F)**
 
-## Folder Structure
+<br>
 
-```text
-.
-├── .gitignore
-├── BUILD-BRIEF.md          # Implementation specification (reference only)
-├── README.md
-├── assets/                 # Original source photographs (kept untouched)
-├── references/             # Original Stitch design exports (kept untouched)
-└── site/                   # Self-contained deployable static website
-    ├── index.html
-    ├── styles.css
-    ├── main.js
-    └── assets/
-        ├── images/
-        │   ├── apple-touch-icon.png
-        │   ├── favicon.png
-        │   ├── ijasydali_wordmark_burgundy_transparent.png
-        │   └── studio.jpg
-        └── garments/
-            ├── kain_selisih_depan_green.png
-            ├── kain_selisih_depan_yellow_1.png
-            ├── kain_selisih_depan_yellow_2.png
-            ├── kain_duyung_blue.png
-            ├── kain_duyung_green.png
-            ├── kain_duyung_red.png
-            ├── kain_selisih_depan_brown.png
-            └── kain_susun_belakang_red.png
-```
+Tempahan Khas &nbsp; · &nbsp; Jahitan Peribadi &nbsp; · &nbsp; Buatan Malaysia
 
-Only the contents of `site/` are needed to host the finished website. All paths inside `site/` are relative and case-correct for GitHub Pages repository subdirectories or any static host.
+</div>
 
-## Local Preview (Windows PowerShell)
+<br>
 
-Using Python (recommended):
+---
 
-```powershell
-cd e:\Tools\projects\ijasydali-thread-needle\site
-py -m http.server 8080
-```
+## Di Sebalik Jahitan
 
-Then open `http://localhost:8080` in your browser. Press `Ctrl+C` in PowerShell to stop the server.
+<img align="right" src="site/assets/images/studio.jpg" alt="Perincian mesin jahit" width="28%">
 
-Alternatively, using Node.js:
+### Kenali Pn. Alijah
 
-```powershell
-cd e:\Tools\projects\ijasydali-thread-needle\site
-npx serve -l 8080 .
-```
+Di sebalik setiap jahitan **Ijasydali Thread & Needle** ialah Pn. Alijah, yang menjahit sendiri setiap tempahan dari rumah.
 
-## Updating the Website
+Setiap pelanggan mempunyai cita rasa, ukuran dan gaya tersendiri. Daripada pemilihan potongan hingga ke kemasan akhir, setiap tempahan disiapkan dengan mengambil kira keperluan dan keselesaan pemakainya.
 
-### 1. Change the WhatsApp number
+Sama ada untuk dipakai bersahaja, ke tempat kerja, menghadiri majlis atau menyambut hari perayaan, setiap tempahan bermula dengan perbincangan bersama Pn. Alijah.
 
-Open `site/main.js` and edit the `CONFIG` object at the top of the file:
+*Setiap helaian ada ceritanya.*
 
-```js
-var CONFIG = {
-  whatsappNumber: '60199062138',
-  whatsappDisplay: '019-906 2138',
-  generalMessage:
-    'Assalamualaikum Pn. Alijah, saya berminat untuk menempah baju kurung daripada Ijasydali Thread & Needle. Boleh saya tahu lebih lanjut mengenai tempahan?'
-};
-```
+<br clear="all">
 
-This automatically updates every general WhatsApp button, the displayed phone number in the footer, and the garment-specific enquiry links inside the modal viewer. For instant no-JS accuracy, also update the static `href="https://wa.me/..."` and `019-906 2138` fallback values in `site/index.html`.
+---
 
-### 2. Add a new garment photograph
+<div align="center">
 
-1. Save the new image (ideally portrait `9:16`, e.g. `1080×1920`, PNG or optimised JPG) into `site/assets/garments/`. Use lowercase filenames with underscores and matching case.
-2. Add an entry to the `GARMENTS` array in `site/main.js`:
-   ```js
-   {
-     id: 'kain_example',
-     group: 'kurung-pahang',
-     src: 'assets/garments/kain_example.png',
-     category: 'Kurung Pahang',
-     skirtStyle: 'Kain Duyung',
-     colour: 'Warna / Perincian',
-     alt: 'Deskripsi gambar dalam Bahasa Melayu'
-   }
-   ```
-3. Add a matching `<figure class="garment-card">` inside the corresponding category track in `site/index.html` with the next `data-garment-index` number (e.g. `8`), and update the initial counter text (e.g. `1 / 4`) and slide `aria-label` values.
+## Hasil Jahitan
 
-### 3. Modify garment descriptions
+Antara tempahan yang telah disiapkan oleh Pn. Alijah.
 
-Update the `category`, `skirtStyle`, `colour`, and `alt` fields in the `GARMENTS` array in `site/main.js`. That single source updates the gallery card captions, accessible button labels, lightbox viewer details, and generated WhatsApp enquiry messages. Also mirror the visible caption/alt text in `site/index.html` so it matches before JavaScript runs.
+*Pilih mana-mana gambar untuk melihat perincian jahitan dengan lebih dekat.*
 
-### 4. Update the FAQ
+</div>
 
-Edit the `<details class="faq-item">` blocks inside `<section id="soalan-lazim">` in `site/index.html`. Put the question inside `<summary><span>...</span>...</summary>` (keep headings out of `<summary>`) and the answer inside `<div class="faq-answer"><p>...</p></div>`. Keep the `open` attribute only on items that should start expanded.
+<br>
 
-### 5. Replace the introductory studio photograph
+### Kurung Kedah
 
-Save your replacement photo as `site/assets/images/studio.jpg` (portrait `3:4` works best, around `1080px` wide) or update the `<img src="...">` path, `width`, `height`, and descriptive Bahasa Melayu `alt` text inside `<section id="kenali-pn-alijah">` in `site/index.html`.
+Potongan ringkas dan longgar untuk gaya yang santai. Perincian poket bercorak memberikan sentuhan tersendiri pada setiap pasang.
 
-Note: The current `site/assets/images/studio.jpg` is a web-optimised (`1080×1620`) copy of the supplied `assets/studio_2.jpg` (sewing machine needle and thread in warm lighting). The original `assets/studio.jpg` and `assets/studio_2.jpg` remain untouched in `assets/`.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="site/assets/garments/kain_selisih_depan_green.png">
+        <img src="site/assets/garments/kain_selisih_depan_green.png" alt="Kurung Kedah Hijau Zaitun" width="100%">
+      </a>
+      <br>
+      <strong>Hijau Zaitun</strong>
+      <br>
+      <sub>Kain Selisih Depan</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="site/assets/garments/kain_selisih_depan_yellow_1.png">
+        <img src="site/assets/garments/kain_selisih_depan_yellow_1.png" alt="Kurung Kedah Kuning Mustard dengan poket zigzag" width="100%">
+      </a>
+      <br>
+      <strong>Kuning Mustard</strong>
+      <br>
+      <sub>Kain Selisih Depan · Poket Zigzag</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="site/assets/garments/kain_selisih_depan_yellow_2.png">
+        <img src="site/assets/garments/kain_selisih_depan_yellow_2.png" alt="Kurung Kedah Kuning Mustard dengan poket bunga" width="100%">
+      </a>
+      <br>
+      <strong>Kuning Mustard</strong>
+      <br>
+      <sub>Kain Selisih Depan · Poket Bunga</sub>
+    </td>
+  </tr>
+</table>
 
-## Preparing for Static Deployment
+<div align="center">
 
-1. Confirm only the contents of `site/` are published (do **not** publish `references/`, source `assets/`, or `BUILD-BRIEF.md`).
-2. When deploying to GitHub Pages, either configure the Pages source/artifact to upload the `site/` directory directly, or copy the contents of `site/` into the publishing branch/directory.
-3. Because every asset link in `site/index.html`, `site/styles.css`, and `site/main.js` uses relative paths (such as `assets/garments/...`), the site works cleanly both at a root domain and under a repository subdirectory (e.g. `https://username.github.io/repository-name/`).
+[**Bertanya tentang Kurung Kedah →**](https://wa.me/60199062138?text=Assalamualaikum%20Pn.%20Alijah%2C%20saya%20berminat%20dengan%20rekaan%20Kurung%20Kedah.%20Boleh%20saya%20tahu%20anggaran%20harga%20dan%20tempoh%20jahitan%3F)
+
+</div>
+
+<br>
+
+### Kurung Moden
+
+Potongan kontemporari dengan siluet yang lebih mengikut bentuk badan, dipadankan dengan kain duyung dan perincian renda.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="site/assets/garments/kain_duyung_blue.png">
+        <img src="site/assets/garments/kain_duyung_blue.png" alt="Kurung Moden Biru Lembut bercorak bunga" width="100%">
+      </a>
+      <br>
+      <strong>Biru Lembut</strong>
+      <br>
+      <sub>Kain Duyung · Corak Bunga</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="site/assets/garments/kain_duyung_green.png">
+        <img src="site/assets/garments/kain_duyung_green.png" alt="Kurung Moden Hijau Lumut dengan perincian renda" width="100%">
+      </a>
+      <br>
+      <strong>Hijau Lumut</strong>
+      <br>
+      <sub>Kain Duyung · Perincian Renda</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+[**Bertanya tentang Kurung Moden →**](https://wa.me/60199062138?text=Assalamualaikum%20Pn.%20Alijah%2C%20saya%20berminat%20dengan%20rekaan%20Kurung%20Moden.%20Boleh%20saya%20tahu%20anggaran%20harga%20dan%20tempoh%20jahitan%3F)
+
+</div>
+
+<br>
+
+### Kurung Pahang
+
+Potongan klasik yang mengekalkan keanggunan busana tradisional Melayu, dengan pelbagai padanan potongan kain mengikut cita rasa pemakai.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="site/assets/garments/kain_duyung_red.png">
+        <img src="site/assets/garments/kain_duyung_red.png" alt="Kurung Pahang Merah Geometrik" width="100%">
+      </a>
+      <br>
+      <strong>Merah Geometrik</strong>
+      <br>
+      <sub>Kain Duyung</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="site/assets/garments/kain_selisih_depan_brown.png">
+        <img src="site/assets/garments/kain_selisih_depan_brown.png" alt="Kurung Pahang Coklat Gelap" width="100%">
+      </a>
+      <br>
+      <strong>Coklat Gelap</strong>
+      <br>
+      <sub>Kain Selisih Depan</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="site/assets/garments/kain_susun_belakang_red.png">
+        <img src="site/assets/garments/kain_susun_belakang_red.png" alt="Kurung Pahang Merah Tua" width="100%">
+      </a>
+      <br>
+      <strong>Merah Tua</strong>
+      <br>
+      <sub>Kain Susun Belakang</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+[**Bertanya tentang Kurung Pahang →**](https://wa.me/60199062138?text=Assalamualaikum%20Pn.%20Alijah%2C%20saya%20berminat%20dengan%20rekaan%20Kurung%20Pahang.%20Boleh%20saya%20tahu%20anggaran%20harga%20dan%20tempoh%20jahitan%3F)
+
+</div>
+
+<br>
+
+> Semua gambar yang dipaparkan merupakan contoh hasil jahitan terdahulu untuk rujukan dan inspirasi. Setiap tempahan baharu dijahit khas mengikut ukuran dan persetujuan bersama pelanggan.
+
+---
+
+## Cara Tempahan
+
+### 01 &nbsp; Hubungi Pn. Alijah
+
+Kongsikan idea, gambar rujukan atau rekaan yang anda minati melalui WhatsApp.
+
+### 02 &nbsp; Bincangkan Rekaan
+
+Bincangkan potongan, ukuran, jenis kain, perincian rekaan dan lain-lain butiran.
+
+### 03 &nbsp; Tempahan dan Jahitan
+
+Setelah segala butiran dipersetujui, Pn. Alijah akan menjahit pakaian anda mengikut ukuran dan rekaan yang telah dibincangkan.
+
+---
+
+## Soalan Lazim
+
+<details>
+<summary><strong>Berapakah harga upah jahitan?</strong></summary>
+
+<br>
+
+Harga bergantung pada jenis pakaian, potongan dan perincian rekaan. Hubungi Pn. Alijah untuk mendapatkan anggaran harga bagi tempahan anda.
+
+</details>
+
+<details>
+<summary><strong>Berapa lamakah tempoh jahitan?</strong></summary>
+
+<br>
+
+Tempoh jahitan bergantung pada jenis rekaan dan jumlah tempahan semasa. Sila maklumkan tarikh pakaian diperlukan semasa membuat pertanyaan.
+
+</details>
+
+<details>
+<summary><strong>Bagaimanakah cara untuk membuat tempahan?</strong></summary>
+
+<br>
+
+Anda boleh menghubungi Pn. Alijah secara terus melalui WhatsApp untuk membincangkan rekaan, ukuran dan butiran tempahan.
+
+</details>
+
+<details>
+<summary><strong>Bolehkah saya berkongsi gambar rekaan sebagai rujukan?</strong></summary>
+
+<br>
+
+Anda boleh berkongsi gambar rujukan melalui WhatsApp untuk berbincang dengan Pn. Alijah tentang kesesuaian potongan, kain dan perincian rekaan yang diinginkan.
+
+</details>
+
+<br>
+
+---
+
+<div align="center">
+
+<br>
+
+<img src="site/assets/images/ijasydali_wordmark_burgundy_transparent.png" alt="Ijasydali" width="200">
+
+<br>
+
+<sub>T H R E A D &nbsp; &amp; &nbsp; N E E D L E</sub>
+
+<br>
+
+## Ada Rekaan Dalam Fikiran?
+
+Kongsikan idea anda dengan Pn. Alijah.<br>
+Mari bincangkan potongan, ukuran dan perincian yang sesuai untuk anda.
+
+<br>
+
+### [Hubungi Pn. Alijah melalui WhatsApp](https://wa.me/60199062138?text=Assalamualaikum%20Pn.%20Alijah%2C%20saya%20berminat%20untuk%20menempah%20baju%20kurung%20daripada%20Ijasydali%20Thread%20%26%20Needle.%20Boleh%20saya%20tahu%20lebih%20lanjut%20mengenai%20tempahan%3F)
+
+**[(+60)019-906 2138](https://wa.me/60199062138)**
+
+<br>
+
+*Setiap jahitan, sentuhan istimewa.*
+
+<br>
+
+---
+
+<sub>Ijasydali Thread & Needle.</sub>
+
+</div>
